@@ -1,0 +1,4 @@
+CC: manager@example.com
+From: Rhea <rhea@example.com>
+Subject: Restore laptop VPN access
+My VPN access is blocked. Please fix the VPN login by 2026-12-05.
